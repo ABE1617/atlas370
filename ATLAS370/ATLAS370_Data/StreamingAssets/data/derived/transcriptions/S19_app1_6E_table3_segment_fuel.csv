@@ -1,7 +1,0 @@
-# source_id=S19 | document=S19 Appendix 1.6E - Boeing Performance Analysis, Malaysian Airlines 777 9M-MRO Missing Occurrence | locator=Appendix 1.6E p.5 Table 3: Flight Segment Details and Fuel Burn (beginning fuel weight = 96,563 lb) | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back cell by cell against rendered page image of Appendix 1.6E p.5 on 2026-12-12: all cells match
-segment,travel_time_h,distance_nm,assumed_flight_level,avg_wind_component_kt_plus_headwind,avg_tas_kt,mach,ending_fuel_weight_lb
-1,0.36,175.3,FL350,-14,478,0.829,"91,242"
-2,0.023,11.1,FL350,-19,470,0.815,"90,911"
-3,0.54,282,FL300,-13,510,0.865,"81,104"
-4,0.34,173.5,FL300,-14,502,0.852,"75,425"
-5,0.092,46.4,FL300,-9,494,0.838,"73,908"

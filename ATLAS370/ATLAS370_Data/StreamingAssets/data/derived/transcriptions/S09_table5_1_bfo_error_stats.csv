@@ -1,4 +1,0 @@
-# source_id=S09 | document=Davey et al. 2016, Bayesian Methods in the Search for MH370 (SpringerBriefs) | locator=book p.31 (PDF p.44) Table 5.1: Statistics of BFO errors for 20 flights of aircraft 9M-MRO prior to MH370 | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back against rendered page image S09 PDF p.44 on 2026-12-12: all cells match
-set,mean_hz_outliers_included,sd_hz_outliers_included,mean_hz_outliers_excluded,sd_hz_outliers_excluded
-Including tarmac,0.2246,4.9592,0.2745,4.0192
-In-flight only,0.1079,5.4840,0.1755,4.3177

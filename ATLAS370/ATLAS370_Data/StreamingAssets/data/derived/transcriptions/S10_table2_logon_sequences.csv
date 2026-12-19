@@ -1,9 +1,0 @@
-# source_id=S10 | document=Holland, MH370 Burst Frequency Offset Analysis and Implications on Descent Rate at End-of-Flight, arXiv:1702.02432v3 | locator=p.7 Table II: Details of log-on sequences used for analysis | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back against rendered page image S10 p.7 on 2026-12-12: all cells match
-identifier,date_and_timestamp,preceding_power_outage,comments
-Log-on 1,23rd Feb. 23:57Z,Between 381 and 442 minutes,"After scheduled A1 maintenance check, some non-zero BERs"
-Log-on 2,26th Feb. 14:11Z,Between 295 and 354 minutes,
-Log-on 3,5th Mar. 03:06Z,Between 35 and 95 minutes,
-Log-on 4,6th Mar. 13:29Z,Between 43 and 103 minutes,
-Log-on 5,6th Mar. 15:02Z,Between 35 and 92 minutes,
-Log-on 6,7th Mar. 12:50Z,Between 228 and 288 minutes,Some non-zero BERs
-Log-on 7,7th Mar. 18:25Z,Between 20 and 78 minutes,First point untrustworthy

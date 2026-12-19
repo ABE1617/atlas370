@@ -17,6 +17,22 @@ ATLAS 370 is built entirely from public data. This file lists the software, imag
 - **Oceana-URP (Apache-2.0):** https://github.com/ZloyKorovanovich/Oceana-URP (commit 5ac8adc), with modifications to the water surface shader. Licence: `LICENSES/Oceana-URP-LICENSE.txt`.
 - Built with Unity. Unity runtime files are distributed under the Unity terms.
 
+## Simulation engine
+
+The simulations run in the ATLAS 370 engine, which is built into the program (`ATLAS370_Data/StreamingAssets/Engine/atlas370-engine.exe`). It is the project's Python code frozen with PyInstaller (GPL-2.0 with the bootloader exception, which places no condition on the frozen program) and contains Python and the open-source packages below. The full list with versions is `LICENSES/python/THIRD_PARTY_PYTHON.md`; each package's own licence files are beside it in `LICENSES/python/<package>/`.
+
+| What | Licence |
+|---|---|
+| Python 3.14 | Python Software Foundation License (PSF-2.0) |
+| NumPy, SciPy, pandas, Shapely, Matplotlib (PSF-based), Cartopy, contourpy, gsw | BSD-3-Clause (Matplotlib: its own PSF-based licence) |
+| Numba, llvmlite | BSD-2-Clause (llvmlite also Apache-2.0 with LLVM exception, for LLVM) |
+| PyArrow | Apache-2.0 |
+| netCDF4, cftime, pyproj, SALib, Skyfield, PyYAML, pydantic, jsonschema | MIT |
+| h5netcdf, xarray | BSD-3-Clause, Apache-2.0 |
+| MCP Python SDK (mcp) | MIT |
+| pywin32 | PSF |
+| the netCDF-C, HDF5, PROJ and GEOS libraries inside netCDF4, pyproj and Shapely | their own permissive licences, shipped with those packages |
+
 ## Data notices
 
 - Contains modified Copernicus Climate Change Service information (ERA5), 2026. Neither the European Commission nor ECMWF is responsible for any use of this information.
@@ -24,6 +40,10 @@ ATLAS 370 is built entirely from public data. This file lists the software, imag
 - Sentinel-2 cloudless 2016 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.
 - NASA Earth Observatory images; NOAA data (public domain, credit requested).
 - Wikipedia material is CC BY-SA 4.0; Geoscience Australia, ATSB and CSIRO material is CC BY.
+- Ocean currents: BRAN2020 Bluelink ReANalysis, CSIRO and the Bureau of Meteorology (Bluelink partnership), CC BY 4.0. Bundled with the simulations (seabed sets) and as the separate download `ATLAS370-ocean-currents-BRAN2020.zip` (surface currents for the drift simulation).
+- Winds: NCEP/NCAR Reanalysis 1, NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (public domain).
+- Sea-floor depths: Geoscience Australia MH370 search bathymetry (150 m grid), CC BY 4.0; ETOPO 2022 15 Arc-Second Global Relief Model, NOAA National Centers for Environmental Information (public domain).
+- Natural Earth land and coastline (public domain); World Magnetic Model 2010 (NOAA NCEI, US Government work); JPL planetary ephemeris DE421 (NASA JPL, US Government work).
 - Air traffic control audio: released by the Government of Malaysia / Malaysia Airlines on 1 May 2014.
 
 ## Photos
