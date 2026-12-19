@@ -1,0 +1,11 @@
+# source_id=S09 | document=Davey et al. 2016, Bayesian Methods in the Search for MH370 (SpringerBriefs) | locator=book p.88 (PDF p.100) Table 10.1: SATCOM messages used for MH370 analysis | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back against rendered page image S09 PDF p.100 on 2026-12-12: all cells match
+# note=source footnote: Measurements marked with an asterisk are available but cannot be used as discussed in the text
+time_utc,measurement_type,bto_used,bto_sd_us,bfo_used
+18:25:34,Anomalous R1200,Y,43,N*
+"18:28:05, 18:28:14",R1200,Y,29,Y
+18:39:55,C-channel,N,-,Y
+"19:41:02, 20:41:04, 21:41:26, 22:41:21",R1200,Y,29,Y
+23:15:02,C-channel,N,-,Y
+00:10:59,R1200,Y,29,Y
+00:19:29,R600,Y,63,N*
+00:19:37,Anomalous R1200,Y,43,N*

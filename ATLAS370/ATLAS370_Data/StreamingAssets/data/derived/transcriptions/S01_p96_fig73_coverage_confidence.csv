@@ -1,0 +1,10 @@
+# source: S01 (ATSB, The Operational Search for MH370, 3 Oct 2017), printed page 96 (PDF page 105), Figure 73 "Coverage statistics and associated confidence of detection, using 100 m x 100 m data gap metric" (figure annotations) and the definitions printed below it; area definitions printed p.95 (PDF p.104)
+# transcribed: 2026-12-12 by researcher agent from the rendered figure (150 dpi crop), exact values as printed
+# check: read back 2026-12-12: figure crops re-read; colour-to-area mapping taken from the numbered list on p.95 (Red, Orange, Yellow, Purple); box colours in the figure match (red/orange/yellow/purple frames)
+area,area_definition_p95,high_confidence_coverage_pct,lower_confidence_coverage_pct,data_gaps_pct,source,locator
+Red,"'Indicative Search Area' out to 27.5 NM to the northwest and 25 NM to the southeast of the 7th arc",98.7,1.1,0.2,S01,p.96 Fig.73; p.95
+Orange,"North of the 'Indicative Search Area' out to 23 NM to the northwest and 17 NM to the southeast of the 7th arc",91.5,7.8,0.7,S01,p.96 Fig.73; p.95
+Yellow,"Furthest north of the 'Indicative Search Area' out to 10 NM to the northwest and 13 NM to the southeast of the 7th arc",97.8,1.1,1.1,S01,p.96 Fig.73; p.95
+Purple,"Outside 27.5 NM to 36 NM to the northwest and 25 NM to 41 NM to the southeast of the 7th arc",97.9,1.5,0.6,S01,p.96 Fig.73; p.95
+Combined total,all areas,97.4,2.1,0.5,S01,p.96 Fig.73
+# definitions (S01 p.96): "'High Confidence Coverage' means a >95 per cent confidence of detection; 'Lower Confidence Coverage' means on average a 70 per cent confidence of detection, and 'Data Gaps' have a zero per cent confidence of detection."

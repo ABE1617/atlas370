@@ -1,0 +1,10 @@
+# source: S01 (ATSB, The Operational Search for MH370, 3 Oct 2017), Appendix D = Fugro "Search for MH370 - Summary Report All Vessels" (FRPT GP1500_SUM_Vol7), report page 22 of 52, S01 PDF page 233, Table 4.1 "Data Holiday and LPD Count"
+# note: the printed footnote "*Includes Go Phoenix and DJ101" applies to the "Remaining Data Holidays and LPDs" columns
+# transcribed: 2026-12-12 by researcher agent, exact values as printed
+# check: read back 2026-12-12 against the pypdf text of S01 PDF page 233; values also agree with HOLIDAYS/LPD constants already in scripts/build_sonar_coverage.py
+category,all_vessels_polygon_count,all_vessels_area_km2,fugro_polygon_count,fugro_area_km2,fugro_percent_of_total_remaining,source,locator
+Equipment Failure,88,17.1,40,3.49,20.41,S01,App. D Table 4.1 (PDF p.233)
+Offtracks,8,19.2,2,0.07,0.36,S01,App. D Table 4.1 (PDF p.233)
+Shadow Zones,5026,312.94,4521,264.09,84.39,S01,App. D Table 4.1 (PDF p.233)
+Terrain Avoidance,146,218.79,120,116.34,53.17,S01,App. D Table 4.1 (PDF p.233)
+Lower Probability of Detection,7440,2510.09,7285,2379.72,94.81,S01,App. D Table 4.1 (PDF p.233)

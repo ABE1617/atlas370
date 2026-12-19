@@ -1,0 +1,24 @@
+# source_id=S09 | document=Davey et al. 2016, Bayesian Methods in the Search for MH370 (SpringerBriefs) | locator=book p.59 (PDF p.72) Table 8.2: Summary of filter parameters | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back against rendered page image S09 PDF p.72 on 2026-12-12: all cells match
+# note=unit 'min' for lat/lon s.d. is as printed; book p.64 says 0.4 deg and p.21 says 0.5 nm (inconsistency, see work/research/paths.md). Chapter 6 gives more digits: beta_mach 1.058e-2, beta_angle 9.792e-3, q_angle 4.074e-8, beta_wind 0.001087, q_wind 0.07021
+section,item,description,value
+Initialisation,Latitude,Gaussian,s.d. 0.4 min
+Initialisation,Longitude,Gaussian,s.d. 0.4 min
+Initialisation,Control Mach,Gaussian,s.d. 0.03
+Initialisation,Control angle,Gaussian,s.d. 1 deg
+Initialisation,BFO bias,Gaussian,s.d. 25 Hz
+Initialisation,Mach deviation,Gaussian,s.d. 0.00311
+Initialisation,Angle deviation,Gaussian,s.d. 0.0826 deg
+Initialisation,North wind deviation,Gaussian,s.d. 5.68 kn
+Initialisation,East wind deviation,Gaussian,s.d. 5.68 kn
+Cruise,Mach,Reversion rate beta_mach,1.06 x10^-2
+Cruise,Mach,Noise strength q_mach,2.05x10^-7 s^-1
+Cruise,Control angle,Reversion rate beta_angle,9.8x 10^-3
+Cruise,Control angle,Noise strength q_angle,4.07x10^-8 rad^2 s^-1
+Cruise,North/East wind,Reversion rate beta_wind,1.09x10^-3
+Cruise,North/East wind,Noise strength q_wind,7.02x10^-2 kn^2s^-1
+Manoeuvres,All,Mean manoeuvre time tau,"~Jeffreys(0.1, 10)"
+Manoeuvres,Mach,Uniform new Mach,0.73-0.84
+Manoeuvres,Control angle,Uniform turn angle,+/-180 deg
+Manoeuvres,Altitude,Uniform new altitude,"25,000 to 43,000 ft"
+Implementation,Branching rate,Constant n-bar within a flight,3-10
+Implementation,Likelihood threshold,Constant eta within a flight,e^-25 or e^-30

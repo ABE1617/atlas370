@@ -1,0 +1,182 @@
+{
+ "type": "FeatureCollection",
+ "name": "mh370_planned_route",
+ "generated_by": "scripts/build_flight_track.py",
+ "caveat": "The filed flight plan, straight from one listed waypoint to the next. The airways between them have further bends that the table does not list, and the table stops at VYK, the last waypoint before Beijing. A plan, not a record.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      101.71,
+      2.75
+     ],
+     [
+      102.05167,
+      3.34167
+     ],
+     [
+      103.22333,
+      5.75333
+     ],
+     [
+      103.585,
+      6.93667
+     ],
+     [
+      104.11833,
+      7.25667
+     ],
+     [
+      106.645,
+      10.81667
+     ],
+     [
+      108.12333,
+      12.66667
+     ],
+     [
+      109.04167,
+      13.95667
+     ],
+     [
+      109.395,
+      16.83333
+     ],
+     [
+      112.245,
+      18.66167
+     ],
+     [
+      112.5,
+      19.0
+     ],
+     [
+      114.03,
+      22.22
+     ],
+     [
+      114.13333,
+      22.54167
+     ],
+     [
+      113.415,
+      24.19
+     ],
+     [
+      116.57167,
+      39.195
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Filed flight plan, Kuala Lumpur to Beijing (to waypoint VYK)",
+    "evidence_grade": "A",
+    "source": "S19 p.295 Table 2.2B; p.292",
+    "route_text": "DCT PIBOS R208 IKUKO R208 IGARI M765 BITOD L637 TSN W1 BMT W12 PCA G221 BUNTA A1 IKELA P901 IDOSI DCT CH DCT BEKOL A461 YIN A461 VYK",
+    "waypoints": [
+     {
+      "name": "PIBOS",
+      "lon": 102.05167,
+      "lat": 3.34167,
+      "airway": "R208",
+      "printed": "N0320.5 E10203.1"
+     },
+     {
+      "name": "IKUKO",
+      "lon": 103.22333,
+      "lat": 5.75333,
+      "airway": "R208",
+      "printed": "N0545.2 E10313.4"
+     },
+     {
+      "name": "IGARI",
+      "lon": 103.585,
+      "lat": 6.93667,
+      "airway": "R208",
+      "printed": "N0656.2 E10335.1"
+     },
+     {
+      "name": "BITOD",
+      "lon": 104.11833,
+      "lat": 7.25667,
+      "airway": "M765",
+      "printed": "N0715.4 E10407.1"
+     },
+     {
+      "name": "TSN",
+      "lon": 106.645,
+      "lat": 10.81667,
+      "airway": "L637",
+      "printed": "N1049.0 E10638.7"
+     },
+     {
+      "name": "BMT",
+      "lon": 108.12333,
+      "lat": 12.66667,
+      "airway": "W1",
+      "printed": "N1240.0 E10807.4"
+     },
+     {
+      "name": "PCA",
+      "lon": 109.04167,
+      "lat": 13.95667,
+      "airway": "W12",
+      "printed": "N1357.4 E10902.5"
+     },
+     {
+      "name": "BUNTA",
+      "lon": 109.395,
+      "lat": 16.83333,
+      "airway": "G221",
+      "printed": "N1650.0 E10923.7"
+     },
+     {
+      "name": "IKELA",
+      "lon": 112.245,
+      "lat": 18.66167,
+      "airway": "A1",
+      "printed": "N1839.7 E11214.7"
+     },
+     {
+      "name": "IDOSI",
+      "lon": 112.5,
+      "lat": 19.0,
+      "airway": "P901",
+      "printed": "N1900.0 E11230.0"
+     },
+     {
+      "name": "CH",
+      "lon": 114.03,
+      "lat": 22.22,
+      "airway": "DCT",
+      "printed": "N2213.2 E11401.8"
+     },
+     {
+      "name": "BEKOL",
+      "lon": 114.13333,
+      "lat": 22.54167,
+      "airway": "DCT",
+      "printed": "N2232.5 E11408.0"
+     },
+     {
+      "name": "YIN",
+      "lon": 113.415,
+      "lat": 24.19,
+      "airway": "A461",
+      "printed": "N2411.4 E11324.9"
+     },
+     {
+      "name": "VYK",
+      "lon": 116.57167,
+      "lat": 39.195,
+      "airway": "A461",
+      "printed": "N3911.7 E11634.3"
+     }
+    ]
+   }
+  }
+ ]
+}

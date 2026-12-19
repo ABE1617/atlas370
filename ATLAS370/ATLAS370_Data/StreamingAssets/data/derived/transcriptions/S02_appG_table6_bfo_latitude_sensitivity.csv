@@ -1,0 +1,16 @@
+# source_id=S02 | document=ATSB MH370 - Definition of Underwater Search Areas, 26 Jun 2014 (updated 30 Jul 2015), Appendix G | locator=report p.58 (PDF p.63) Appendix G Table 6: BFO Sensitivity to Aircraft Latitude Errors (-5 deg / True / +5 deg) | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back cell by cell against rendered page image S02 PDF p.63 on 2026-12-12: all cells match
+parameter,minus,true,plus,unit,notes
+Time,17:07,17:07,17:07,UTC,
+Aircraft Latitude,0.27,5.27,10.27,degN,
+Aircraft Longitude,102.79,102.79,102.79,degE,
+Aircraft Ground Speed,867,867,867,kph,
+Aircraft Heading,25,25,25,degETN,
+Bias Component,152.5,152.5,152.5,Hz,From Calibration
+Aircraft Freq. Compensation,398.3,489.5,577.1,Hz,Calculated (for 64.5degE satellite)
+Aircraft Doppler (uplink),-367.9,-459.4,-547.5,Hz,Aircraft velocity towards satellite
+Satellite Doppler (uplink),-7.6,-3.2,+1.1,Hz,Satellite velocity towards aircraft
+Satellite Doppler (downlink),-71.9,-71.9,-71.9,Hz,Satellite velocity towards Perth GES
+Satellite and EAFC Effect,24.1,24.1,24.1,Hz,Measured
+Predicted BFO,127.5,131.7,135.5,Hz,
+Measured BFO,132.0,132.0,132.0,Hz,Measured
+Error,-4.5,-0.3,3.5,Hz,Close match at true latitude

@@ -1,0 +1,8 @@
+vessel,imo,built,length_m,search_equipment,involvement,source,grade
+Fugro Equator,9627411,2012,65.74,Kongsberg EM302 multibeam; deep tow (EdgeTech 75/410 kHz); Hugin AUV from Oct 2016,2014-06 to 2017-02,S01 App.A; p.50,A
+GO Phoenix,9495208,2013,91.0,ProSAS PS-60 synthetic aperture sonar deep tow,2014-09 to 2015-06,S01 App.A; p.50,A
+Fugro Discovery,9152882,1997,70.0,Deep tow (EdgeTech 75/410 kHz),2014-10 to 2016-08,S01 App.A; p.50,A
+Fugro Supporter,8518364,1994,75.39,Hugin AUV; multibeam,2015-01 to 2015-05,S01 App.A; p.50,A
+Havila Harmony,9343596,2005,92.95,Hugin AUV,2015-11 to 2016-03,S01 App.A; p.50,A
+Dong Hai Jiu 101,9654816,2012,116.95,ProSAS PS-60 deep tow; Phoenix Remora III ROV,2016-01 to 2016-12,S01 App.A; p.50,A
+Zhu Kezhen,,,,"Reson Seabat 7150 multibeam (12 kHz), bathymetry only",2014,S01 App.A; p.50,A

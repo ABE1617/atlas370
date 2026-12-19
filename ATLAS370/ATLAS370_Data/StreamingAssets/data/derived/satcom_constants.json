@@ -1,0 +1,90 @@
+{
+ "satellite": {
+  "name": "Inmarsat-3 F1 (IOR)",
+  "nominal_longitude_deg_e": 64.5,
+  "nominal_altitude_km": 35788.122,
+  "note": "inclined geosynchronous: sub-satellite latitude moved between about 1.6N and 1.6S during the flight",
+  "source": "S09 5.1-5.2; S02 p.24"
+ },
+ "ges_perth": {
+  "lat": -31.8,
+  "lon": 115.9,
+  "ecef_km": [
+   -2368.8,
+   4881.1,
+   -3342.0
+  ],
+  "source": "S08 Table 2"
+ },
+ "aes_klia_calibration": {
+  "lat": 2.7,
+  "lon": 101.7,
+  "ecef_km": [
+   -1293.0,
+   6238.3,
+   303.5
+  ],
+  "source": "S08 Table 2"
+ },
+ "frequencies_mhz": {
+  "l_band_uplink": 1646.6525,
+  "c_band_downlink": 3615.1525,
+  "source": "S02 p.56"
+ },
+ "bto": {
+  "bias_us": -495679,
+  "formula": "range(sat-aircraft) = c*(BTO - bias)/2 - range(sat-GES)",
+  "log_on_request_offset_us": 4600,
+  "anomalous_r1200_correction": "N x 7820 us (S09 5.2)",
+  "tolerance_km": 10,
+  "sigma_us": {
+   "R1200": 29,
+   "R600": 62,
+   "anomalous_R1200": 43
+  },
+  "source": "S08; S02 p.20,54-55; S09 5.2"
+ },
+ "bfo": {
+  "fixed_bias_hz": 150,
+  "noise_sigma_hz_empirical": 4.3,
+  "noise_sigma_hz_model": 7,
+  "sensitivity": "about 1.7 Hz per 100 ft/min vertical speed near the 7th arc (elevation ~38.8 deg)",
+  "formula": "BFO = dF_up + dF_down + df_comp + df_sat + df_AFC + df_bias",
+  "source": "S08 Table 5; S09 5.3; S10; S05 p.3-4"
+ },
+ "end_of_flight_descent_rate_fpm": {
+  "S05_table2": {
+   "00:19:29": [
+    3800,
+    14200
+   ],
+   "00:19:37": [
+    14600,
+    25000
+   ]
+  },
+  "S10_holland": {
+   "00:19:29": [
+    2900,
+    14800
+   ],
+   "00:19:37": [
+    13800,
+    25300
+   ],
+   "mean_downward_acceleration_g": 0.68
+  },
+  "S01_p102": {
+   "00:19:29": [
+    2900,
+    15200
+   ],
+   "00:19:37": [
+    13800,
+    25300
+   ]
+  },
+  "grade": "B",
+  "note": "bounds depend on whether the SDU oscillator was warming up after a power interruption"
+ }
+}

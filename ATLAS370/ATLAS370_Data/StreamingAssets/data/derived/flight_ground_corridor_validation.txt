@@ -1,0 +1,15 @@
+Finer imagery along the recorded track (scripts/build_flight_ground_corridor.py)
+========================================================================
+
+Imagery: EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0
+
+  ok    corridor13 (zoom 13, within 20 km of the track, land only): 1212 chunks of 2 x 2 tiles, 0 tiles missing
+  ok    corridor13: block compression (BC1) against the tiles: 39.4 dB peak signal to noise; over 32
+  ok    corridor13: file size 211818844 bytes as its header says
+  corridor13: 9.5 m a pixel, 1212 chunks (28940 km2), 8 mip levels, 211.8 MB; chunk rows 1904-1988, columns 6375-6441
+  ok    corridor11 (zoom 11, within 100 km of the track, land only): 364 chunks of 2 x 2 tiles, 0 tiles missing
+  ok    corridor11: block compression (BC1) against the tiles: 37.8 dB peak signal to noise; over 32
+  ok    corridor11: file size 63615580 bytes as its header says
+  corridor11: 38.2 m a pixel, 364 chunks (139065 km2), 8 mip levels, 63.6 MB; chunk rows 472-501, columns 1574-1613
+
+RESULT: all checks passed

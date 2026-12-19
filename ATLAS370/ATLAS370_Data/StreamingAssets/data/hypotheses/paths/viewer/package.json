@@ -1,0 +1,73 @@
+{
+ "camera": {
+  "heading_deg": 0.0,
+  "height_m": 7000000.0,
+  "lat": -17.0,
+  "lon": 92.0,
+  "pitch_deg": -90.0
+ },
+ "description": "Grade S. Scenario (grade S): the DST Group path model with one switch changed by this project. Not an official result, not a search area. ",
+ "grade_summary": {
+  "counts": {
+   "S": 8
+  },
+  "lowest": "S"
+ },
+ "layers": [
+  {
+   "file": "layers/arc7_density_fuel-feasible.geojson",
+   "id": "arc7_density_fuel-feasible",
+   "metadata": "layers/arc7_density_fuel-feasible.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_fuel-window.geojson",
+   "id": "arc7_density_fuel-window",
+   "metadata": "layers/arc7_density_fuel-window.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_as06-no-later-turn.geojson",
+   "id": "arc7_density_as06-no-later-turn",
+   "metadata": "layers/arc7_density_as06-no-later-turn.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_bto-only.geojson",
+   "id": "arc7_density_bto-only",
+   "metadata": "layers/arc7_density_bto-only.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_comp-nominal.geojson",
+   "id": "arc7_density_comp-nominal",
+   "metadata": "layers/arc7_density_comp-nominal.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_turns-only.geojson",
+   "id": "arc7_density_turns-only",
+   "metadata": "layers/arc7_density_turns-only.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_ctt-lnav-only.geojson",
+   "id": "arc7_density_ctt-lnav-only",
+   "metadata": "layers/arc7_density_ctt-lnav-only.json",
+   "type": "contours"
+  },
+  {
+   "file": "layers/arc7_density_wind-0.9.geojson",
+   "id": "arc7_density_wind-0.9",
+   "metadata": "layers/arc7_density_wind-0.9.json",
+   "type": "contours"
+  }
+ ],
+ "run_id": "paths-scenarios",
+ "schema": "atlas370.viewer.package/1",
+ "time_domain": {
+  "end": "2014-03-08T00:20:00Z",
+  "start": "2014-03-07T18:01:49Z"
+ },
+ "title": "7th-arc crossing under changed switches (scenarios)"
+}

@@ -1,0 +1,16 @@
+Street lights at night round Kuala Lumpur (scripts/build_street_lights.py)
+========================================================================
+
+Roads: (c) OpenStreetMap contributors, ODbL
+
+  ok    32 Overpass boxes of 32 read
+  266095 roads: trunk 1984, motorway 3855, primary 5891, motorway_link 4314, trunk_link 1672, primary_link 2090, secondary 9808, secondary_link 2435, tertiary 14894, tertiary_link 1983, residential 76736, unclassified 18424, living_street 107, service 121902
+  ok    motorway: at 7888 of its points the raster holds a median 250 within one pixel (its weight 255)
+  ok    primary: at 12043 of its points the raster holds a median 230 within one pixel (its weight 235)
+  ok    residential: at 162917 of its points the raster holds a median 100 within one pixel (its weight 125)
+  Kuala Lumpur city centre (3.148 N 101.693 E): 225; KLIA terminal area (2.753 N 101.711 E): 43 (shown, not checked)
+  share of cells lit (> 40 of 255): 14.1%
+  ok    a street grid, not a wash: 14.1% of cells lit
+  street_lights.tex: 2880 x 5400 px of 0.000139 deg (15.4 m), 13 mipmaps, 6.1 MB on disk, 20.7 MB on the GPU
+
+RESULT: all checks passed

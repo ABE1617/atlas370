@@ -1,0 +1,32 @@
+Land under the recorded flight (scripts/build_flight_terrain.py)
+============================================================
+
+1) Sources
+  ok    ETOPO_2022_v1_15s_N00E090_surface.tif SHA-256 6dd0256279008afba0e420555640b4b7319515db2e350a4e5dc0704d5acc162d
+  ok    ETOPO_2022_v1_15s_N00E105_surface.tif SHA-256 8b01f462384e4792205affd3415edce8c615dc2b071fd80df0295f91cb3822b8
+  ok    ETOPO_2022_v1_15s_N15E090_surface.tif SHA-256 75795dd4a787b996698fe8efa717cd0d06b869dde4cf3c99e9ff3abb58457125
+  ok    ETOPO_2022_v1_15s_N15E105_surface.tif SHA-256 d2cb7e439d3d85805ea9f55f5c873286e73c63dcb8de6e2b3e16fb6e8882cbd0
+  ok    every cell of 90-106 E, -3-14 N filled (3840 x 4080 cells of 1/240 degree)
+
+2) The file
+  ok    decoded again: all 15667200 values equal what was meant to be written
+  land cells 3928677 (25.1%), highest 3673 m, compressed block 4155156 bytes
+
+3) Named places (the cell they fall in)
+  ok    KLIA, between the runways (AIP elevation 21 m): 17.5 m, land
+  ok    Penang Hill: 710.4 m, land
+  ok    Gunung Tahan, highest point of the peninsula (2,187 m): 2021.7 m, land
+  ok    Mount Kerinci, Sumatra (3,805 m): 3673.1 m, land
+  ok    Malacca Strait, mid-channel off Port Klang: -39.0 m, sea
+  ok    Gulf of Thailand near IGARI: -47.0 m, sea
+  ok    Andaman Sea, last radar position: -389.0 m, sea
+  ok    KLIA 17.5 m against the published 21 m (within 10 m: the DEM is a 460 m cell average)
+  ok    every check point stored as its ETOPO value rounded to the metre
+
+4) Coastline against the base map (Natural Earth 1:50m, data/derived/basemap_land.geojson)
+  cells where the two agree on land or sea: 98.83%
+  distance from each of the 1281 Natural Earth coastline vertices in the area to this coastline (to the nearest cell, so +-0.3 km): median 0.93 km, 90th percentile 2.49 km, largest 36.3 km
+  Natural Earth 1:50m is generalised (a 0.5 mm line at 1:50 million is 25 km); this coastline is the DEM's own.
+  ok    median distance under 1.5 km
+
+RESULT: all checks passed

@@ -1,0 +1,5 @@
+id,place,lat,lon,km_from_6th_arc_ring,km_from_7th_arc_ring,note
+P1,Diego Garcia,-7.31,72.41,-2430,-2481,negative = closer to the satellite than the ring; timing tolerance is about 10 km
+P2,"Kudahuvadhoo, Maldives",2.67,72.89,-2504,-2552,negative = closer to the satellite than the ring; timing tolerance is about 10 km
+P3,Last secondary radar position area (IGARI),6.94,103.59,-430,-500,negative = closer to the satellite than the ring; timing tolerance is about 10 km
+P4,"Gulf of Thailand, mid",8.5,102.5,-516,-585,negative = closer to the satellite than the ring; timing tolerance is about 10 km

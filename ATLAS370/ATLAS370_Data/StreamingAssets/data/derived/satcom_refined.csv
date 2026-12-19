@@ -1,0 +1,14 @@
+date_utc,time_utc,channel,bfo_hz,bto_us_refined,note,source,grade
+2014-03-07,16:42:32,R1200,125,14900,,S08 Table 6,A
+2014-03-07,16:55:53,R1200,159,15240,,S08 Table 6,A
+2014-03-07,17:07:19,R1200,132,15660,,S08 Table 6,A
+2014-03-07,18:25:27,R600,142,12520,BTO = measured 17120 minus 4600 us (log-on request offset). BFO on power-up is affected by oscillator warm-up (S10),S08 Table 6,A
+2014-03-07,18:39:58,C (telephony),88,,"average of 51 values, range 86-90 Hz; unanswered ground-to-air call; no BTO on voice channels",S08 Table 6,A
+2014-03-07,19:41:03,R1200,111,11500,,S08 Table 6,A
+2014-03-07,20:41:05,R1200,141,11740,,S08 Table 6,A
+2014-03-07,21:41:27,R1200,168,12780,,S08 Table 6,A
+2014-03-07,22:41:22,R1200,204,14540,,S08 Table 6,A
+2014-03-07,23:14:03,C (telephony),217,,"average of 29 values, range 216-222 Hz; unanswered ground-to-air call; no BTO",S08 Table 6,A
+2014-03-08,00:11:00,R1200,252,18040,,S08 Table 6,A
+2014-03-08,00:19:29,R600,182,18400,"BTO = measured 23000 minus 4600 us. BFO far below the ~260 Hz level-flight expectation (S05, S10)",S08 Table 6,A
+2014-03-08,00:19:37,R1200,-2,,"raw BTO 49660 us is anomalous and not used by Ashton/ATSB; BFO -2 Hz used for descent-rate bounds (S05, S10)",S08 Table 6,A

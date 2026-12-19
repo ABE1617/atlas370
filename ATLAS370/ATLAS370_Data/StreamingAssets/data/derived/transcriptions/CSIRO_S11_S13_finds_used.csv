@@ -1,0 +1,8 @@
+# source: S11, S12, S13 (CSIRO drift reports). The finds that the reports name explicitly, with the dates as the reports print them.
+# transcribed: 2026-12-12 by researcher agent; quotes verbatim
+# check: read back 2026-12-12 by script search of each quote in the stated PDF page text; all found
+item,place,date_as_printed,quote,source,locator,debris_csv_item,debris_csv_date
+flaperon,Ile de La Reunion,29 July 2015,"starting with the flaperon that washed up on the shores of Ile de La Reunion on 29 July 2015.",S11,§1 p.1 (PDF p.7),1,2015-07-29
+engine cowling 'Roy',"Mossel Bay, South Africa",23 Dec 2015 (first seen),"Replicas of ‘Roy’ (first seen at Mossel Bay, South Africa on 23 Dec 2015)",S11,Fig.2.3.3 caption p.5 (PDF p.11),4,2016-03-22
+flap track fairing,"Daghatane Beach, Mozambique",27 Dec 2015,"the piece of flap track fairing (found on Daghatane Beach, Mozambique, on 27 Dec 2015)",S11,Fig.2.3.3 caption p.5 (PDF p.11),2,2015-12-27
+outer flap,Tanzania,June 2016,"This is consistent with the outer flap being found there in June 2016",S11,§3.1 p.15 (PDF p.21),19,2016-06-20

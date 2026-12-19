@@ -1,0 +1,25 @@
+# source_id=S19 | document=S19 Appendix 1.6E - Boeing Performance Analysis, Malaysian Airlines 777 9M-MRO Missing Occurrence | locator=Appendix 1.6E p.6 Table 4: Range Capability for Altitude/Speed Combinations (from Arc 1); * = MRC | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back cell by cell against rendered page image of Appendix 1.6E p.6 on 2026-12-12: all 22 rows match
+# note=FL350 rows at 475 and 466 kt both print Mach 0.824 in the source
+flight_level,tas_kt,mach,time_h,range_nm
+FL400,494,0.861,5.0,2491
+FL400,475,0.828,5.9,2803
+FL400,469,0.818*,6.0,2806
+FL400,417,0.727,6.1,2538
+FL350,500,0.867,4.7,2356
+FL350,475,0.824,5.6,2657
+FL350,466,0.824,5.9,2747
+FL350,443,0.769*,6.2,2711
+FL350,400,0.694,6.6,2624
+FL300,500,0.848,4.5,2270
+FL300,437,0.742,5.7,2523
+FL300,416,0.706*,6.1,2552
+FL300,323,0.548,6.8,2181
+FL250,471,0.782,4.6,2151
+FL250,383,0.642*,6.1,2363
+FL250,291,0.483,6.8,1970
+FL150,407,0.65,4.5,1835
+FL150,333,0.532*,5.8,1923
+FL150,250,0.399,6.75,1662
+FL030,345,0.535,4.2,1446
+FL030,284,0.437*,5.7,1534
+FL030,235,0.359,6.2,1464

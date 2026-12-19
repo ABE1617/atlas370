@@ -1,0 +1,18 @@
+date_utc,time_utc,su_type,channel,channel_unit,rx_power_dbm,bfo_hz,bto_us_raw,source,grade
+2014-03-07,16:42:32,0x62 Acknowledge User Data (R-channel),IOR-R1200-0-36ED,4,-57.6,125,14900,S08 Table 1,A
+2014-03-07,16:55:53,0x22 Access Request (R/T-channel),IOR-R1200-0-36ED,4,-56.2,159,15240,S08 Table 1,A
+2014-03-07,17:07:19,0x22 Access Request (R/T-channel),IOR-R1200-0-36ED,4,-55.7,132,15660,S08 Table 1,A
+2014-03-07,18:25:27,0x10 Log-on Request (ISU)/Log-on Flight Information (SSU),IOR-R600-0-36E1,8,-52.3,142,17120,S08 Table 1,A
+2014-03-07,18:25:34,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36ED,4,-54.6,273,51700,S08 Table 1,A
+2014-03-07,18:27:04,Eleven Octet User Data,IOR-R1200-0-36ED,4,-54.2,176,12560,S08 Table 1,A
+2014-03-07,18:27:04,Four Octet User Data,IOR-R1200-0-36ED,4,-54.7,175,12520,S08 Table 1,A
+2014-03-07,18:27:08,0x62 Acknowledge User Data (R-channel),IOR-R1200-0-36ED,4,-54.9,172,12520,S08 Table 1,A
+2014-03-07,18:28:06,0x22 Access Request (R/T-channel),IOR-R1200-0-36ED,4,-54.5,144,12500,S08 Table 1,A
+2014-03-07,18:28:15,0x62 Acknowledge User Data (R-channel),IOR-R1200-0-36ED,4,-54.5,143,12480,S08 Table 1,A
+2014-03-07,19:41:03,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36ED,4,-54.5,111,11500,S08 Table 1,A
+2014-03-07,20:41:05,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36ED,4,-55.5,141,11740,S08 Table 1,A
+2014-03-07,21:41:27,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36ED,4,-54.1,168,12780,S08 Table 1,A
+2014-03-07,22:41:22,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36ED,4,-53.0,204,14540,S08 Table 1,A
+2014-03-08,00:11:00,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36ED,4,-53.3,252,18040,S08 Table 1,A
+2014-03-08,00:19:29,0x10 Log-on Request (ISU)/Log-on Flight Information (SSU),IOR-R600-0-36F8,10,-51.0,182,23000,S08 Table 1,A
+2014-03-08,00:19:37,0x15 Log-on/Log-off Acknowledge,IOR-R1200-0-36F6,10,-53.7,-2,49660,S08 Table 1,A

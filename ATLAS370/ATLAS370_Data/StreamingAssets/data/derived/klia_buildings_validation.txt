@@ -1,0 +1,33 @@
+KLIA Terminal 1's buildings for the flight view (scripts/build_klia_buildings.py)
+========================================================================
+
+1) Main Terminal Building and Contact Pier (OSM relation 6848621, 99651 m2)
+  ok    the pier's two long faces from OSM: 40 m apart (airside face -658 m, landside -698 m from the frame's origin across the pier)
+  ok    the pier's length along its centre line: 911 m
+  ok    MTB roof units on the OSM block: 39 (S78: 39), 36.7 m square (block 52429 m2 over 39)
+  ok    MTB roof at its columns: 34.1 m (5.69 storeys: (390,000 m2 - 2 x pier 45875 m2) / block 52429 m2)
+
+2) Satellite Building A (OSM relation 4504617, 73394 m2, atrium 1503 m2)
+  ok    satellite walls: 14.4 m (2.40 storeys: 176,000 m2 / 73394 m2)
+  ok    arm 1 (heading 56 deg): 47 m wide, 340 m long, centre line 0.6 m off the hub
+  ok    arm 2 (heading 326 deg): 51 m wide, 370 m long, centre line 3.3 m off the hub
+  ok    arm 3 (heading 236 deg): 53 m wide, 330 m long, centre line 1.1 m off the hub
+  ok    arm 4 (heading 146 deg): 51 m wide, 350 m long, centre line -4.1 m off the hub
+
+3) Tower East (OSM way 866700357 and its parts)
+  ok    Tower East's top from OSM: 130.00 m (S78: 130 m tall)
+  ok    13 stacked parts, radii 4.5, 5.5, 6.4, 7.4, 8.3, 9.4, 10.4, 11.5, 12.0, 6.7, 7.7, 8.7, 3.1 m
+
+4) Hangars, cargo sheds, car parks, the hotel and other buildings near T1 (OSM footprints; flat roofs)
+  ok    hangars: 5; cargo sheds: 11; car parks: 4; hotel: 2; others: 63
+
+5) Contact stands and aerobridges (OSM lead-in lines; C1's stop from the AIP via departure_ground.json)
+  ok    contact stands with an aerobridge: pier 18 (S78: 20 for the MTB and pier), satellite 25 (S78: 26)
+  ok    C1: stop 17.1 m from the satellite's face along its heading 325.52 deg
+  ok    every aerobridge at least 5 m from its stand's centre line (a widebody's fuselage is about 6 m wide): least 6.4 m (A3)
+
+6) The Aerotrain's guideway
+  ok    the track: OSM (S54): 22 ways of railway=monorail (the APM's two tracks and its depot spur), elevated where OSM has bridge=yes, in tunnels where tunnel=yes; 1285 m of elevated guideway drawn, the tunnels left out
+  ok    the guideway's raised parts at least 35 m from MH370's path from the stand to the runway (half a 777's span with a margin): 35.2 m
+
+Wrote data/derived/flight_ground/klia_buildings.json: 89 buildings, 43 stands with aerobridges, 100 OSM buildings replaced; 0 checks failed.

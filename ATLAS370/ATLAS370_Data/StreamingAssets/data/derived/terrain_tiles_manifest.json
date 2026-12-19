@@ -1,0 +1,237 @@
+{
+ "schema": "mh370-terrain-tiles/1",
+ "generated_by": "scripts/build_terrain_tiles.py",
+ "validation": "data/derived/terrain_tiles_validation.txt",
+ "credit": "Bathymetry: Geoscience Australia, MH370 Phase 1, CC BY 4.0; background: NOAA NCEI ETOPO 2022",
+ "extent": {
+  "west": 78.0,
+  "east": 112.13333333333333,
+  "north": -15.0,
+  "south": -44.86666666666667,
+  "why": "Every underwater search area in the archive (Phase 2 strips and contacts at 32-40 S, the June 2014 priority and wide areas, the April 2014 areas and the AUV area near 21 S 104 E) and the 7th arc with a margin, on whole level-5 tiles. The GA grid's main body along the arc (28-42 S) is all inside; its single transit lines north of 15 S and east of 112.13 E are not."
+ },
+ "grid": {
+  "crs": "WGS84 longitude and latitude (EPSG:4326)",
+  "origin_lon": 78.0,
+  "origin_lat": -15.0,
+  "origin_is": "north-west corner",
+  "cells_per_degree_level0": 960,
+  "tile_cells": 128,
+  "tile_samples": 129,
+  "top_level": 7,
+  "sample_position": "sample (i, j) of level L stands at the centre of its cell: lon = origin_lon + (i + 0.5) * cell, lat = origin_lat - (j + 0.5) * cell, cell = 2^L / cells_per_degree_level0 degrees",
+  "tile_contents": "tile (tx, ty) of level L holds samples i = 128 tx ... 128 tx + 128 and j = 128 ty ... 128 ty + 128 (129 x 129, row 0 northmost): its last row and column are the first of its neighbours",
+  "levels_of_detail": "levels 2 to 7 cover the whole extent; level-1 tiles exist for every level-2 tile holding multibeam and level-0 tiles for every level-1 tile holding multibeam; the four children of a tile exist together or not at all"
+ },
+ "pack_format": {
+  "magic": "MHTPACK1",
+  "byte_order": "little-endian",
+  "header": "8 bytes magic; int32 level, tile_cells, tile_samples, tile_count; then tile_count entries of int32 tx, int32 ty, int64 offset, int32 length, int32 flags (1 = has multibeam, 2 = has fill, 4 = has samples with no data)",
+  "tile": "zlib stream (RFC 1950) of 129 x 129 float32 heights, then 129 x 129 uint8 source codes, both row by row from the north-west"
+ },
+ "heights": {
+  "unit": "metres, positive up (depths are negative)",
+  "encoding": "float32; NaN where there is no data",
+  "source_codes": {
+   "0": "none",
+   "1": "multibeam: Geoscience Australia ship survey (S16)",
+   "2": "fill: NOAA ETOPO 2022 (S48), not measured by the search"
+  },
+  "resampling": "multibeam: bilinear between the GA pixels that have a depth, only where the pixel holding the cell centre has one; fill: ETOPO value at level 2, bilinear between ETOPO cell centres at levels 0 and 1; coarser levels: mean of the children of the winning kind (multibeam if two or more of four)"
+ },
+ "vertical_datum": {
+  "multibeam": "mean sea level, as stated by Geoscience Australia",
+  "fill": "EGM2008 geoid (ETOPO 2022)",
+  "difference": "Mean sea level stands within about a metre of the geoid in the open ocean (the mean dynamic topography). That is far below the uncertainty of deep-water multibeam and of the fill, so the two are joined without a correction.",
+  "viewer": "The viewer draws these heights from the WGS84 ellipsoid. The geoid lies some tens of metres from the ellipsoid here; that moves sea level and sea floor together and changes no depth."
+ },
+ "levels": [
+  {
+   "level": 0,
+   "cell_deg": 0.0010416666666666667,
+   "cell_m_north_south": 115.8,
+   "file": "terrain_L0.pack",
+   "tile_columns": 256,
+   "tile_rows": 224,
+   "tiles": 7612,
+   "tiles_with_multibeam": 6309,
+   "cells_multibeam": 62130391,
+   "cells_fill": 62584617,
+   "covers_whole_extent": false,
+   "bytes": 330722382,
+   "sha256": "f38eaf16adc15f8964948d3a1f4370ab1398e2f515599b1319d4381b62c07319"
+  },
+  {
+   "level": 1,
+   "cell_deg": 0.0020833333333333333,
+   "cell_m_north_south": 231.7,
+   "file": "terrain_L1.pack",
+   "tile_columns": 128,
+   "tile_rows": 112,
+   "tiles": 2404,
+   "tiles_with_multibeam": 1902,
+   "cells_multibeam": 15684256,
+   "cells_fill": 23702880,
+   "covers_whole_extent": false,
+   "bytes": 98947240,
+   "sha256": "2df3e3eadfa34ee0a6eca0fbff025744f75c0175240d88f20a852b8d28e5e899"
+  },
+  {
+   "level": 2,
+   "cell_deg": 0.004166666666666667,
+   "cell_m_north_south": 463.3,
+   "file": "terrain_L2.pack",
+   "tile_columns": 64,
+   "tile_rows": 56,
+   "tiles": 3584,
+   "tiles_with_multibeam": 602,
+   "cells_multibeam": 3961042,
+   "cells_fill": 54759214,
+   "covers_whole_extent": true,
+   "bytes": 86563881,
+   "sha256": "fd895f8f14830a3d0434a74f374de04ad89b6656b6f2dd93714bb48aeb9fda6d"
+  },
+  {
+   "level": 3,
+   "cell_deg": 0.008333333333333333,
+   "cell_m_north_south": 926.6,
+   "file": "terrain_L3.pack",
+   "tile_columns": 32,
+   "tile_rows": 28,
+   "tiles": 896,
+   "tiles_with_multibeam": 206,
+   "cells_multibeam": 1007316,
+   "cells_fill": 13672748,
+   "covers_whole_extent": true,
+   "bytes": 31054367,
+   "sha256": "a4abb50f97eddbb839c54231fc8c1af950e990930d56f95b8739adbbed63da1c"
+  },
+  {
+   "level": 4,
+   "cell_deg": 0.016666666666666666,
+   "cell_m_north_south": 1853.2,
+   "file": "terrain_L4.pack",
+   "tile_columns": 16,
+   "tile_rows": 14,
+   "tiles": 224,
+   "tiles_with_multibeam": 71,
+   "cells_multibeam": 259915,
+   "cells_fill": 3410101,
+   "covers_whole_extent": true,
+   "bytes": 9507408,
+   "sha256": "f420334486a3b1430f55cfed1511af15d6c21510dc13527830adbb584ce260ea"
+  },
+  {
+   "level": 5,
+   "cell_deg": 0.03333333333333333,
+   "cell_m_north_south": 3706.5,
+   "file": "terrain_L5.pack",
+   "tile_columns": 8,
+   "tile_rows": 7,
+   "tiles": 56,
+   "tiles_with_multibeam": 26,
+   "cells_multibeam": 68845,
+   "cells_fill": 848659,
+   "covers_whole_extent": true,
+   "bytes": 2734835,
+   "sha256": "953ed0fd1cc898ea0762913d67c6224e0de41225ac2fa8c789016fff0a4057f6"
+  },
+  {
+   "level": 6,
+   "cell_deg": 0.06666666666666667,
+   "cell_m_north_south": 7413.0,
+   "file": "terrain_L6.pack",
+   "tile_columns": 4,
+   "tile_rows": 4,
+   "tiles": 16,
+   "tiles_with_multibeam": 9,
+   "cells_multibeam": 18938,
+   "cells_fill": 210950,
+   "covers_whole_extent": true,
+   "bytes": 746713,
+   "sha256": "d86f599bb0fb76211bfca0ae353cccab653831407c474abf6f8ba91ea21ddb61"
+  },
+  {
+   "level": 7,
+   "cell_deg": 0.13333333333333333,
+   "cell_m_north_south": 14826.0,
+   "file": "terrain_L7.pack",
+   "tile_columns": 2,
+   "tile_rows": 2,
+   "tiles": 4,
+   "tiles_with_multibeam": 3,
+   "cells_multibeam": 5406,
+   "cells_fill": 52194,
+   "covers_whole_extent": true,
+   "bytes": 195699,
+   "sha256": "9f43987d11a0998fabc0461b9aa013d1430104d5475749170a6603397bf35cb1"
+  }
+ ],
+ "stats": {
+  "etopo_note": "ETOPO 2022 has 3 place(s) in this extent that rise to within 200 m of the surface (74 cells above -200 m around 88.01 E 27.31 S, highest -46 m; 15 cells above -200 m around 88.00 E 27.31 S, highest -96 m; 194 cells above -200 m around 87.31 E 30.23 S, highest 9 m). The extent is open ocean with no charted land, and the GA multibeam nowhere rises above -631 m, so these peaks are probably errors in the fill. They are kept as published and drawn as fill.",
+  "ga_height_min_m": -7013.37451171875,
+  "ga_height_max_m": -631.2356567382812,
+  "tile_height_min_m": -7371.0,
+  "tile_height_max_m": 9.0,
+  "multibeam_area_km2": 690369,
+  "ga_vs_etopo": {
+   "cells": 3658133,
+   "median_m": -0.10107421875,
+   "mean_m": -0.03062407365949849,
+   "std_m": 12.089819030308268,
+   "median_abs_m": 1.45751953125,
+   "p90_abs_m": 9.49267578125,
+   "p99_abs_m": 50.11361328125008,
+   "max_abs_m": 598.9580078125,
+   "share_within_10_m": 0.9061357255190011,
+   "share_within_50_m": 0.9899722071340763,
+   "share_within_100_m": 0.9970539616793593,
+   "rms_m": 12.09070327813356
+  }
+ },
+ "sources": [
+  {
+   "id": "S16",
+   "file": "Southern_Indian_Ocean__MH370__Bathymetry_2017_150m_MSL_cog.tif",
+   "sha256": "247f4be9f1044eb1ca9305369fc117be9ab9f375632f2772c3af788c1794094e",
+   "licence": "CC BY 4.0",
+   "url": "https://pid.geoscience.gov.au/dataset/ga/100315"
+  },
+  {
+   "id": "S48",
+   "file": "ETOPO_2022_v1_15s_S15E075_surface.tif",
+   "sha256": "cfa9bc0c51867590c8c8db65561a64cfbc50224b0b5fdb4a1da92ca6bfca3986",
+   "licence": "public domain"
+  },
+  {
+   "id": "S48",
+   "file": "ETOPO_2022_v1_15s_S15E090_surface.tif",
+   "sha256": "63fc336777aa9bd24b824835a09c32d8d81e4ca13699f46242e72e8cf3a6ea02",
+   "licence": "public domain"
+  },
+  {
+   "id": "S48",
+   "file": "ETOPO_2022_v1_15s_S15E105_surface.tif",
+   "sha256": "73c68ed33d08fbac252e17ba41149a70eccd9c18381754e040e32441fbd893e7",
+   "licence": "public domain"
+  },
+  {
+   "id": "S48",
+   "file": "ETOPO_2022_v1_15s_S30E075_surface.tif",
+   "sha256": "f70deb505b07210d0a71863ed5325e83df848830923597ca1755764d97013c7c",
+   "licence": "public domain"
+  },
+  {
+   "id": "S48",
+   "file": "ETOPO_2022_v1_15s_S30E090_surface.tif",
+   "sha256": "a2cd0e57af94229d6f6735dca16c8afdd982b8e1d590a5291b4e8ecf30b51f27",
+   "licence": "public domain"
+  },
+  {
+   "id": "S48",
+   "file": "ETOPO_2022_v1_15s_S30E105_surface.tif",
+   "sha256": "8257884b7d2e1ee1d0a328c1187d1a330eb9f9b16c0e218eb8dcbd99602b3034",
+   "licence": "public domain"
+  }
+ ]
+}

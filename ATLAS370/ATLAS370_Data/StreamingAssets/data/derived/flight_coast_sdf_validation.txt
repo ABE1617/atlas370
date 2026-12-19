@@ -1,0 +1,50 @@
+Coastline of the flight view: signed distance to the GSHHG shore, OpenStreetMap's round the peninsula (scripts/build_flight_coast_sdf.py)
+========================================================================
+
+1) Source
+  ok    gshhg\download\gshhg-shp-2.3.7.zip: 149157845 bytes, as data/sources.csv gives for S67
+  SHA-256 8dbbe7e071e77e9e75f2d639239099ebca8d5c16d6a07df8169729d49f15cf41
+  GSHHS_shp/f/GSHHS_f_L1: 4350 rings meet the box, 1352679 points
+  osm/coastline/coastline.json: 2966 coastline ways, 180952 points, SHA-256 07facb0a406ed9682001f6be311f116776feb0cfc72aca46289f9a0f98fbe850
+  OpenStreetMap's coast in 99.5-104.5 E, 1.0-7.5 N (blended into GSHHG's over 20 km inside its edges): 60465 pixels change side, 36773 become land, 23692 sea; islets too small for a pixel 506
+
+2) The field (7680 x 8160 pixels of 1/480 degree, 232 m north-south)
+  sign by point in polygon at 2935955 pixels within reach of the coast; 97665 differed from the first fill
+  islands too small for any pixel's centre, given their nearest pixel: 351
+  shoreline densified to <= 15 m: 16975769 points; land 24.7% of the pixels
+  ok    stored sign equals the land mask at every pixel (land 128-255, sea 0-127)
+  ok    stored distance within half a step (7.8 m) of the computed one
+  ok    continuous: neighbouring pixels differ by at most 267 m (a pixel 232 m, a step 15.7 m, half the densifying 7.5 m)
+  at the islets' pixels the largest difference to a neighbour is 392 m (reported)
+
+3) Named places
+  ok    KLIA, between the runways (2.7456, 101.7099): +2000 m (land expected)
+  ok    Penang Hill (5.4243, 100.2690): +2000 m (land expected)
+  ok    Kuala Lumpur city centre (3.1480, 101.6930): +2000 m (land expected)
+  ok    Banda Aceh (5.5483, 95.3238): +2000 m (land expected)
+  ok    Port Klang, North Port's wharves (3.0233, 101.3617): +375 m (land expected)
+  ok    Pulau Indah, east shore by the channel (2.9148, 101.3148): +210 m (land expected)
+  ok    Banting coast at Kelanang (2.7990, 101.4094): +404 m (land expected)
+  ok    Banting coast at Morib (2.7448, 101.4469): +215 m (land expected)
+  ok    Tanjung Sepat (2.6594, 101.5594): +340 m (land expected)
+  ok    Sepang coast at Sungai Pelek (2.6344, 101.6219): +261 m (land expected)
+  ok    Sepang coast at Bagan Lalang (2.6031, 101.6906): +271 m (land expected)
+  ok    Malacca Strait, mid-channel off Port Klang (2.8000, 101.0000): -2000 m (sea expected)
+  ok    Gulf of Thailand near IGARI (6.9364, 103.5856): -2000 m (sea expected)
+  ok    Andaman Sea, last radar position (6.8000, 97.7200): -2000 m (sea expected)
+  ok    Penang Strait between the island and Butterworth (5.4000, 100.3450): -914 m (sea expected)
+  Pulau Perak (about 0.4 km): land pixels within 1.5 km 0, highest distance inland -2000 m (reported, not checked)
+  Pulau Jarak (about 0.6 km): land pixels within 1.5 km 7, highest distance inland +180 m (reported, not checked)
+  Pulau Rondo, Aceh (about 1 km): land pixels within 1.5 km 7, highest distance inland +227 m (reported, not checked)
+  Pulau Ketam (mangrove): land pixels within 1.5 km 161, highest distance inland +1749 m (reported, not checked)
+
+4) Against ETOPO 2022's own coast (the heights' zero crossing, 460 m cells)
+  ok    ETOPO land above 20 m is land in the field at 99.46% of its cells
+  ok    ETOPO sea (clamped at -20 m) is sea in the field at 99.98% of its cells
+  cells more than 2000 m from the coast where ETOPO says the other side: 11722 of 15667200 (0.075%)
+  ok    coast_sdf.tex read back equals the field
+
+5) The file
+  coast_sdf.tex: 7680 x 8160 px, 13 mipmaps, 3.2 MB on disk, 83.6 MB on the GPU
+
+RESULT: all checks passed

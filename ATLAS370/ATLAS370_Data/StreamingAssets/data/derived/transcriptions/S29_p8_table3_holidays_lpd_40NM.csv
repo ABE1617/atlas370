@@ -1,0 +1,11 @@
+# source: S29 (Geoscience Australia for ATSB, MH370 Data Review - Final Report, 8 March 2022), printed page 8 (PDF page 8), Table 3 "Sources of holidays and low-probability detection areas within 40NM of the proposed crash location."
+# transcribed: 2026-12-12 by researcher agent, exact values as printed; no rounding
+# check: read back 2026-12-12 against the rendered PDF page 8 (image) and against the pypdf text of page 8; all 7 rows and the total match. Row sum 1.57+5.37+48.91+0.17+8.44+8.33 = 72.79 (equals printed total)
+mechanism,area_km2,source,locator
+Additional missing data,1.57,S29,p.8 Table 3
+Equipment Failure,5.37,S29,p.8 Table 3
+Lower probability of detection (LPD),48.91,S29,p.8 Table 3
+Off-tracks,0.17,S29,p.8 Table 3
+Terrain avoidance,8.44,S29,p.8 Table 3
+Shadow zones,8.33,S29,p.8 Table 3
+Total,72.79,S29,p.8 Table 3

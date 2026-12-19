@@ -1,0 +1,152 @@
+{
+ "script": "scripts/build_flight_ground.py",
+ "imagery": {
+  "credit": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "levels": [
+   {
+    "name": "region",
+    "file": "imagery_region.tex",
+    "zoom": 8,
+    "west": 90.0,
+    "north": 14.0625,
+    "cell_deg": 0.00274658203125,
+    "columns": 5888,
+    "rows": 6400,
+    "metres_per_pixel": 305.41,
+    "bytes": 9174607,
+    "mipmaps": 13
+   },
+   {
+    "name": "peninsula",
+    "file": "imagery_peninsula.tex",
+    "zoom": 9,
+    "west": 99.4921875,
+    "north": 7.734375,
+    "cell_deg": 0.001373291015625,
+    "columns": 3840,
+    "rows": 5120,
+    "metres_per_pixel": 152.7,
+    "bytes": 7413447,
+    "mipmaps": 13
+   },
+   {
+    "name": "climb",
+    "file": "imagery_climb.tex",
+    "zoom": 11,
+    "west": 101.25,
+    "north": 3.779296875,
+    "cell_deg": 0.00034332275390625,
+    "columns": 3072,
+    "rows": 4096,
+    "metres_per_pixel": 38.18,
+    "bytes": 6222356,
+    "mipmaps": 13
+   },
+   {
+    "name": "klia",
+    "file": "imagery_klia.tex",
+    "zoom": 13,
+    "west": 101.57958984375,
+    "north": 2.98828125,
+    "cell_deg": 8.58306884765625e-05,
+    "columns": 2816,
+    "rows": 3840,
+    "metres_per_pixel": 9.54,
+    "bytes": 5693059,
+    "mipmaps": 12
+   }
+  ]
+ },
+ "lights": {
+  "file": "night_lights_2012.tex",
+  "west": 90.0,
+  "north": 14.0009765625,
+  "cell_deg": 0.00439453125,
+  "columns": 3641,
+  "rows": 3869,
+  "radiance_at_255": 30.0,
+  "gamma": 2.2,
+  "period": "April and October 2012",
+  "credit": "Night Lights 2012, NASA Earth Observatory and NOAA NGDC, Suomi NPP VIIRS day/night band, composite of April and October 2012, through NASA GIBS",
+  "mipmaps": 12,
+  "bytes": 496175
+ },
+ "osm": {
+  "file": "osm_features.bin",
+  "credit": "(c) OpenStreetMap contributors, ODbL",
+  "records": 151138,
+  "buildings": 150676,
+  "klia2_left_out": {
+   "buildings": 98,
+   "aprons": 6,
+   "taxiways": 26
+  },
+  "storey_m": 3.2,
+  "airport_storey_m": 6.0,
+  "default_m": 6.0,
+  "default_airport_m": 20.0,
+  "taxiway_width_m": 23.0,
+  "bytes": 4068109
+ },
+ "runways": {
+  "credit": "AIP Malaysia, WMKK AD 2.12 (CAAM eAIP, edition 2026-05-19)",
+  "runways": [
+   {
+    "designators": "14L/32R",
+    "a": [
+     2.7784778,
+     101.7018528
+    ],
+    "a_elevation_m": 16.6,
+    "b": [
+     2.7483417,
+     101.7220583
+    ],
+    "b_elevation_m": 21.2,
+    "length_m": 4019,
+    "width_m": 60.0
+   },
+   {
+    "designators": "14R/32L",
+    "a": [
+     2.7432889,
+     101.6979528
+    ],
+    "a_elevation_m": 16.5,
+    "b": [
+     2.7132944,
+     101.7180639
+    ],
+    "b_elevation_m": 14.5,
+    "length_m": 4000,
+    "width_m": 60.0
+   },
+   {
+    "designators": "15/33",
+    "a": [
+     2.7382139,
+     101.6774917
+    ],
+    "a_elevation_m": 8.4,
+    "b": [
+     2.7085194,
+     101.6974028
+    ],
+    "b_elevation_m": 8.3,
+    "length_m": 3960,
+    "width_m": 60.0
+   }
+  ]
+ },
+ "takeoff": {
+  "first_point": [
+   2.796111,
+   101.690278,
+   1242.0
+  ],
+  "along_m": 6355.2,
+  "across_m": 22.9,
+  "runway_length_m": 4019.0
+ }
+}

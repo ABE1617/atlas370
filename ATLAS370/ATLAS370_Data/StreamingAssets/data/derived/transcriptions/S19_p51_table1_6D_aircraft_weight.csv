@@ -1,0 +1,15 @@
+# source: S19 (Malaysian ICAO Annex 13 Safety Investigation Team, Safety Investigation Report MH370/01/2018, 2 July 2018), printed page 51 (PDF page 97), Table 1.6D "Aircraft Weight"; section 1.6.5 Weight and Balance
+# transcribed: 2026-12-12 by researcher agent, exact values as printed
+# check: read back 2026-12-12 against the pypdf text of S19 PDF pages 96-97. Internal consistency: TOW 223,469 = ZFW 174,369 + take-off fuel 49,100; ZFW 174,369 = DOW 143,283 + total traffic load 31,086
+# caution: the text on PDF p.96 (printed p.50) gives "Dry Operating Weight (DOW) of 145,150 kg" from the 2009 weight schedule, which differs from the table's DOW 143,283 kg for the flight; BEW 138,918.7 kg (p.50 and p.51)
+item,actual_kg,maximum_kg,source,locator
+Take-off Weight (TOW),223469,286897,S19,p.51 Table 1.6D
+Zero Fuel Weight (ZFW),174369,195044,S19,p.51 Table 1.6D
+Take-off Fuel,49100,-,S19,p.51 Table 1.6D
+Landing Weight (LDW),186269,208652,S19,p.51 Table 1.6D
+Trip Fuel,37200,-,S19,p.51 Table 1.6D
+Total Traffic Load,31086,-,S19,p.51 Table 1.6D
+Total Payload (Load in compartment),14296,-,S19,p.51 Table 1.6D
+Passenger & Luggage,16790,-,S19,p.51 Table 1.6D
+Dry Operating Weight (DOW),143283,-,S19,p.51 Table 1.6D
+Basic Empty Weight (BEW; text not table),138918.7,-,S19,p.50 and p.51 text (section 1.6.5)

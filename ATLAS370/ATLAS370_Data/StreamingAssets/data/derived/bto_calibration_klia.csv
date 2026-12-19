@@ -1,0 +1,18 @@
+time_utc,bto_us,path_km,transmission_delay_us,bias_us,predicted_path_km,error_km,source,grade
+16:00:13,14820,153037,510478,-495658,153044,-6.3,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:00:17,14740,153037,510478,-495738,153020,17.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:00:18,14780,153037,510478,-495698,153032,5.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:00:18,14820,153037,510478,-495658,153044,-6.3,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:00:23,14740,153037,510478,-495738,153020,17.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:00:23,14820,153037,510478,-495658,153044,-6.3,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:00:32,14820,153037,510478,-495658,153044,-6.3,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:09:37,14840,153048,510514,-495674,153050,-1.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:09:47,14840,153048,510514,-495674,153050,-1.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:11:04,14840,153048,510514,-495674,153050,-1.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:11:13,14860,153048,510514,-495654,153056,-7.7,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:27:59,14920,153068,510581,-495661,153074,-5.5,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:28:16,14860,153068,510581,-495721,153056,12.5,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:29:17,14860,153068,510581,-495721,153056,12.5,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:29:42,14920,153068,510581,-495661,153074,-5.5,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:29:50,14940,153068,510581,-495641,153080,-11.5,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A
+16:29:52,14920,153068,510581,-495661,153074,-5.5,S08 Table 3 = S02 App.G Table 2 (mean bias -495679 us),A

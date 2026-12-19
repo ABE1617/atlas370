@@ -1,0 +1,16 @@
+# source_id=S04 | document=ATSB MH370 - Definition of Underwater Search Areas (update), 3 Dec 2015 | locator=report p.9 (PDF p.13) 18:25 table and report p.10 (PDF p.14) 00:19 table | transcribed_by=researcher sub-agent (Claude Opus 5.5), 2026-12-12 | check=read back against S04 PDF p.13-14 text layer on 2026-12-12 (born-digital text tables)
+# note=S04 footnote 6: earlier ATSB reports gave the SDU time as 2 minutes and 40 seconds; manufacturer testing showed approximately 60 seconds
+sequence,time_utc,event,comment
+18:25 sequence,17:07:48,ACARS message from aircraft.,Power loss occurred at some time between these times.
+18:25 sequence,18:03:41,GES initiated transmission without response.,Power loss occurred at some time between these times.
+18:25 sequence,18:24:27,Approximate time of SDU power restoration.,SDU required approximately 60 seconds to transmit a log-on request after power application.
+18:25 sequence,18:25:27,SDU initiated log-on request.,SDU began log-on process to satellite system.
+18:25 sequence,18:25:34,Log-on request complete.,SDU successfully logged onto satellite system.
+18:25 sequence,18:27:03,In-Flight Entertainment system (IFE) sets up a ground connection via SATCOM for a SMS/email application.,89 seconds after completion of log-on request.
+18:25 sequence,18:28:05,IFE sets up a ground connection via SATCOM for a built-in test equipment (BITE) application.,151 seconds after completion of log-on request.
+00:19 sequence,00:11:00,Transmission from SDU to GES.,Hourly ping as previously described.
+00:19 sequence,00:17:30,Approximate APU start time.,APU requires approximately 60 seconds to provide electrical power.
+00:19 sequence,00:18:30,Approximate time of SDU power restoration.,SDU required approximately 60 seconds after power application to begin transmitting a log-on request.
+00:19 sequence,00:19:29,SDU initiated log-on request.,SDU began log-on process to satellite system.
+00:19 sequence,00:19:37,Log-on request complete.,SDU successfully logged onto satellite system.
+00:19 sequence,00:21:06,Expected IFE set up of first ground connection.,IFE set up request did not occur.
