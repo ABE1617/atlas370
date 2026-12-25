@@ -7,20 +7,20 @@ ATLAS 370 is built entirely from public data. This file lists the software, imag
 | What | Used for | Licence | Licence text |
 |---|---|---|---|
 | Oceana-URP, v2.0 for Unity 6 | Flight view: the ocean surface near the aircraft (below 400 m), its baked waves scaled to the sea state | Apache License 2.0 | `Docs/licenses/Oceana-URP-LICENSE.txt` |
-| Boeing 777 model and its Malaysia Airlines texture | Aircraft view: the airframe and its paint | GNU GPL v2 | `Assets/Atlas/Resources/Atlas/Models/Aircraft777/LICENSE.txt` |
+| Boeing 777-200ER model (FlightGear), in its own blank paint | Aircraft view: the airframe and its paint | GNU GPL v2 or later | `Assets/Atlas/Resources/Atlas/Models/Aircraft777/LICENSE.txt` |
 | Lucide icons | Interface icons | ISC | `Assets/Atlas/Resources/Atlas/Icons/LICENSE-Lucide.txt` |
 | IBM Plex Mono | Interface type | SIL OFL 1.1 | `Assets/Atlas/Resources/Atlas/Fonts/LICENSE-IBMPlexMono.txt` |
 | Space Grotesk | Interface type | SIL OFL 1.1 | `Assets/Atlas/Resources/Atlas/Fonts/LICENSE-SpaceGrotesk.txt` |
 | Noto Sans SC | Interface type (Chinese) | SIL OFL 1.1 | `Assets/Atlas/Resources/Atlas/Fonts/NotoSansSC-LICENSE.txt` |
 
-- **Boeing 777 model (GPL-2.0-or-later):** the FlightGear 777 by Syd Adams, Justin Smithies and the other FlightGear authors, converted for this program. Its Malaysia Airlines texture (`Models/Liveries-200ER/MAS.png`, FGAddon revision 21865) was redrawn at 8192 x 8192 with the registration 9M-MRO; windows, doors and panel lines come from the same package's vector paint kit. The redrawn texture is under the same licence and is included as an image: `ATLAS370_Data/StreamingAssets/data/derived/models/aircraft_777_9m-mro_livery.png`. Source: https://sourceforge.net/p/flightgear/fgaddon/HEAD/tree/trunk/Aircraft/777/ . Licence: `LICENSES/Aircraft777-LICENSE.txt`.
-- **Malaysia Airlines name and logo:** trademarks of their owner, not covered by the GPL, shown only because the real aircraft carried them. This project is not connected with, or endorsed by, Malaysia Airlines.
+- **Boeing 777 model (GPL-2.0-or-later):** the FlightGear 777-200ER by Syd Adams, Justin Smithies and the other FlightGear authors, converted for this program and shown in the package's own blank paint. Get it from its source: https://sourceforge.net/p/flightgear/fgaddon/21865/tree/trunk/Aircraft/777/ (FGAddon revision 21865). Licence: `LICENSES/Aircraft777-LICENSE.txt`.
+- **Malaysia Airlines name and logo:** trademarks of their owner. They appear only in real, credited photographs. This project is not connected with, or endorsed by, Malaysia Airlines.
 - **Oceana-URP (Apache-2.0):** https://github.com/ZloyKorovanovich/Oceana-URP (commit 5ac8adc), with modifications to the water surface shader. Licence: `LICENSES/Oceana-URP-LICENSE.txt`.
 - Built with Unity. Unity runtime files are distributed under the Unity terms.
 
 ## Simulation engine
 
-The simulations run in the ATLAS 370 engine, which is built into the program (`ATLAS370_Data/StreamingAssets/Engine/atlas370-engine.exe`). It is the project's Python code frozen with PyInstaller (GPL-2.0 with the bootloader exception, which places no condition on the frozen program) and contains Python and the open-source packages below. The full list with versions is `LICENSES/python/THIRD_PARTY_PYTHON.md`; each package's own licence files are beside it in `LICENSES/python/<package>/`.
+The simulations run in the ATLAS 370 engine, which is built into the program (`ATLAS370_Data/StreamingAssets/Engine/atlas370-engine.exe`). It is the project's own code, compiled and packed with PyInstaller (GPL-2.0 with the bootloader exception, which places no condition on the frozen program) and contains Python and the open-source packages below. The full list with versions is `LICENSES/python/THIRD_PARTY_PYTHON.md`; each package's own licence files are beside it in `LICENSES/python/<package>/`.
 
 | What | Licence |
 |---|---|
@@ -184,3 +184,4 @@ The evidence shown is derived from these sources (positions, times, figures and 
 | S93 | Penang Bridge (encyclopedia article), revision 1391592449 | Wikipedia | revision as retrieved 2026-12-25 | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Penang_Bridge |
 | S94 | Sultan Abdul Halim Muadzam Shah Bridge (encyclopedia article), revision 1369788840 | Wikipedia | revision as retrieved 2026-12-25 | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Sultan_Abdul_Halim_Muadzam_Shah_Bridge |
 | S95 | Andaman Island, Penang (encyclopedia article), revision 1391297507 | Wikipedia | revision as retrieved 2026-12-25 | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Andaman_Island,_Penang |
+| S96 | No proof MH370 deliberately crashed, says Liow | The Star (Malaysia) | 2016-08-04 | news article, linked only | https://www.thestar.com.my/news/nation/2016/08/04/mh370-no-proof-flight-deliberately-crashed |

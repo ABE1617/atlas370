@@ -21,7 +21,7 @@ ATLAS 370 is a free Windows program that helps people see and understand what is
 - It is made for illustration, research and education, from public data only.
 - It is **not** an official investigation, and it does not claim to know where the aircraft is. The simulations are speculative.
 - Parts of the 3D scenes, such as the water entry, clouds, the sea and city lights, are illustrations and not evidence.
-- It is not connected with, or endorsed by, Malaysia Airlines, Boeing, or any government or investigation body. The Malaysia Airlines name and logo are trademarks of their owner and appear only because the real aircraft carried them.
+- It is not connected with, or endorsed by, Malaysia Airlines, Boeing, or any government or investigation body. The aircraft in the 3D views is a plain white one. The airline's name and logo are trademarks of their owner and appear only in real, credited photographs.
 
 ## Download and run
 
@@ -45,13 +45,9 @@ Windows may show a SmartScreen warning because the program is not signed: choose
 
 ATLAS 370 is free to use. Please do not reverse engineer it or present it as your own. The parts made by others keep their own licences. The full text is in [LICENSE.md](LICENSE.md).
 
-## Authorities and rights holders
+## Takedown
 
-If the Malaysian authorities want this project changed or taken down, I will comply. If they want to use it, or anything in it that is mine to give, they are welcome to, free of charge. Details are in [LICENSE.md](LICENSE.md#malaysian-authorities).
-
-## Contact
-
-Found a mistake, a missing source, or something that should not be here? [Open an issue](../../issues). Issues are public, so please do not post private details there.
+If the Malaysian authorities or Malaysia Airlines want this project, or any part of it, taken down, I will comply. [Open an issue](../../issues) to say so. Issues are public.
 
 Developed by Alili Mohamed Bahaeddine.
 

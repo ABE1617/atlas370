@@ -18,6 +18,7 @@ The engine (atlas370-engine.exe) is the project's Python package frozen with PyI
 | contourpy | 1.4.0 | BSD-3-Clause |
 | cryptography | 51.0.1 | Apache-2.0 OR BSD-3-Clause |
 | cycler | 0.12.1 | BSD License |
+| Cython | 3.3.2 | Apache-2.0 |
 | dill | 0.4.1 | BSD-3-Clause |
 | fonttools | 4.69.1 | MIT |
 | geographiclib | 2.1 | MIT |
