@@ -7,13 +7,14 @@ ATLAS 370 is built entirely from public data. This file lists the software, imag
 | What | Used for | Licence | Licence text |
 |---|---|---|---|
 | Oceana-URP, v2.0 for Unity 6 | Flight view: the ocean surface near the aircraft (below 400 m), its baked waves scaled to the sea state | Apache License 2.0 | `Docs/licenses/Oceana-URP-LICENSE.txt` |
-| Boeing 777 model | Aircraft view: the airframe | GNU GPL v2 | `Assets/Atlas/Resources/Atlas/Models/Aircraft777/LICENSE.txt` |
+| Boeing 777 model and its Malaysia Airlines texture | Aircraft view: the airframe and its paint | GNU GPL v2 | `Assets/Atlas/Resources/Atlas/Models/Aircraft777/LICENSE.txt` |
 | Lucide icons | Interface icons | ISC | `Assets/Atlas/Resources/Atlas/Icons/LICENSE-Lucide.txt` |
 | IBM Plex Mono | Interface type | SIL OFL 1.1 | `Assets/Atlas/Resources/Atlas/Fonts/LICENSE-IBMPlexMono.txt` |
 | Space Grotesk | Interface type | SIL OFL 1.1 | `Assets/Atlas/Resources/Atlas/Fonts/LICENSE-SpaceGrotesk.txt` |
 | Noto Sans SC | Interface type (Chinese) | SIL OFL 1.1 | `Assets/Atlas/Resources/Atlas/Fonts/NotoSansSC-LICENSE.txt` |
 
-- **Boeing 777 model (GPL-2.0-or-later):** the FlightGear 777 by Syd Adams, Justin Smithies and the other FlightGear authors, converted for this program with a neutral paint scheme. Source: https://sourceforge.net/p/flightgear/fgaddon/HEAD/tree/trunk/Aircraft/777/ . Licence: `LICENSES/Aircraft777-LICENSE.txt`.
+- **Boeing 777 model (GPL-2.0-or-later):** the FlightGear 777 by Syd Adams, Justin Smithies and the other FlightGear authors, converted for this program. Its Malaysia Airlines texture (`Models/Liveries-200ER/MAS.png`, FGAddon revision 21865) was redrawn at 8192 x 8192 with the registration 9M-MRO; windows, doors and panel lines come from the same package's vector paint kit. The redrawn texture is under the same licence and is included as an image: `ATLAS370_Data/StreamingAssets/data/derived/models/aircraft_777_9m-mro_livery.png`. Source: https://sourceforge.net/p/flightgear/fgaddon/HEAD/tree/trunk/Aircraft/777/ . Licence: `LICENSES/Aircraft777-LICENSE.txt`.
+- **Malaysia Airlines name and logo:** trademarks of their owner, not covered by the GPL, shown only because the real aircraft carried them. This project is not connected with, or endorsed by, Malaysia Airlines.
 - **Oceana-URP (Apache-2.0):** https://github.com/ZloyKorovanovich/Oceana-URP (commit 5ac8adc), with modifications to the water surface shader. Licence: `LICENSES/Oceana-URP-LICENSE.txt`.
 - Built with Unity. Unity runtime files are distributed under the Unity terms.
 
@@ -39,6 +40,7 @@ The simulations run in the ATLAS 370 engine, which is built into the program (`A
 - Generated using E.U. Copernicus Marine Service Information (GLORYS12, GLOBAL_MULTIYEAR_PHY_001_030).
 - Sentinel-2 cloudless 2016 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.
 - NASA Earth Observatory images; NOAA data (public domain, credit requested).
+- Roads, coastline and buildings: © OpenStreetMap contributors, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright .
 - Wikipedia material is CC BY-SA 4.0; Geoscience Australia, ATSB and CSIRO material is CC BY.
 - Ocean currents: BRAN2020 Bluelink ReANalysis, CSIRO and the Bureau of Meteorology (Bluelink partnership), CC BY 4.0. Bundled with the simulations (seabed sets) and as the separate download `ATLAS370-ocean-currents-BRAN2020.zip` (surface currents for the drift simulation).
 - Winds: NCEP/NCAR Reanalysis 1, NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (public domain).
@@ -165,3 +167,20 @@ The evidence shown is derived from these sources (positions, times, figures and 
 | S76 | 14 CFR Part 25 (FAR 25), sections 25.303 Factor of safety, 25.337 Limit maneuvering load factors, 25.629 Aeroelastic stability requirements (eCFR text) | US Federal Aviation Administration / Office of the Federal Register (eCFR) | eCFR as archived 2025-02-02 (25.303), 2025-02-12 (25.337), 2025-02-04 (25.629) | US Government work (public domain) | https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25 |
 | S77 | AIP Malaysia, WMKK (Kuala Lumpur International / Sepang): AD 2.8 aprons and taxiways, AD 2.9 surface movement guidance and markings, AD 2.14 approach and runway lighting, AD 2.15 other lighting; charts AD 2-WMKK-2-1 (aerodrome), 2-3 (ground lightings and runway markings), 2-5 (ground lighting) and 2-10 (aircraft parking/docking chart, table 1); eAIP edition 2026-05-19 | Civil Aviation Authority of Malaysia (CAAM) | 2026-05-19 | official publication; not for operational use here | https://aip.caam.gov.my/aip/eAIP/2026-05-19/html/eAIP/WM-AD-2.WMKK-en-MS.html |
 | S78 | Kuala Lumpur International Airport (encyclopedia article), revision 1391782273 | Wikipedia | revision of 2026-12-16 (retrieved 2026-12-18) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport |
+| S79 | Petronas Towers (encyclopedia article), revision 1391475436 | Wikipedia | revision of 2026-12-14 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Petronas_Towers |
+| S80 | Kuala Lumpur Tower (encyclopedia article), revision 1391475569 | Wikipedia | revision of 2026-12-14 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Kuala_Lumpur_Tower |
+| S81 | Telekom Tower (encyclopedia article), revision 1391475895 | Wikipedia | revision of 2026-12-14 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Telekom_Tower |
+| S82 | Petronas Tower 3 (encyclopedia article), revision 1392982466 | Wikipedia | revision of 2026-12-23 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Petronas_Tower_3 |
+| S83 | Tun Perak Tower (encyclopedia article), revision 1391477684 | Wikipedia | revision of 2026-12-14 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Tun_Perak_Tower |
+| S84 | The Intermark (encyclopedia article), revision 1391477721 | Wikipedia | revision of 2026-12-14 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/The_Intermark |
+| S85 | Maxis Tower (encyclopedia article), revision 1391652019 | Wikipedia | revision of 2026-12-15 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Maxis_Tower |
+| S86 | Berjaya Times Square (encyclopedia article), revision 1391663178 | Wikipedia | revision of 2026-12-15 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Berjaya_Times_Square |
+| S87 | List of tallest buildings in Kuala Lumpur (encyclopedia article), revision 1393161585 | Wikipedia | revision of 2026-12-24 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Kuala_Lumpur |
+| S88 | List of tallest buildings in Kuala Lumpur, as it stood before the flight (encyclopedia article), revision 586497732 | Wikipedia | revision of 2013-12-17 (retrieved 2026-12-25) | CC BY-SA 3.0 | https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Kuala_Lumpur |
+| S89 | Ilham Tower (encyclopedia article), revision 1391476172 | Wikipedia | revision of 2026-12-14 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Ilham_Tower |
+| S90 | List of tallest buildings in Malaysia, as it stood before the flight (encyclopedia article), revision 595106082 | Wikipedia | revision of 2014-02-12 (retrieved 2026-12-25) | CC BY-SA 3.0 | https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Malaysia |
+| S91 | Pavilion Kuala Lumpur (encyclopedia article), revision 1384206930 | Wikipedia | revision of 2026-11-07 (retrieved 2026-12-25) | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Pavilion_Kuala_Lumpur |
+| S92 | OpenStreetMap: buildings of central Kuala Lumpur (3.10-3.20 N, 101.64-101.76 E), and which of them were on the map at 16:47 UTC on 7 March 2014 | OpenStreetMap contributors | retrieved 2026-12-25 | ODbL 1.0; attribution '(c) OpenStreetMap contributors' | https://www.openstreetmap.org/copyright |
+| S93 | Penang Bridge (encyclopedia article), revision 1391592449 | Wikipedia | revision as retrieved 2026-12-25 | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Penang_Bridge |
+| S94 | Sultan Abdul Halim Muadzam Shah Bridge (encyclopedia article), revision 1369788840 | Wikipedia | revision as retrieved 2026-12-25 | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Sultan_Abdul_Halim_Muadzam_Shah_Bridge |
+| S95 | Andaman Island, Penang (encyclopedia article), revision 1391297507 | Wikipedia | revision as retrieved 2026-12-25 | CC BY-SA 4.0 | https://en.wikipedia.org/wiki/Andaman_Island,_Penang |
