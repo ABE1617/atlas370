@@ -1,15 +1,32 @@
 # ATLAS 370
 
-An interactive 3D atlas of the public evidence on Malaysia Airlines flight MH370: the flight path and radar, the Inmarsat satellite arcs, the debris finds, the search areas and the main theories, on a globe, a regional map and a flight view of the aircraft.
+*For the 239 people aboard and the families who are still waiting.*
 
-Developed by Alili Mohamed Bahaeddine.
+ATLAS 370 is a free Windows program that helps people see and understand what is publicly known about Malaysia Airlines flight MH370, which disappeared on 8 March 2014. It puts the flight path and radar, the satellite arcs, the debris finds, the search areas and the main theories together in 3D, each with its source.
 
-> Developed for illustration, research and educational purposes only. Built entirely from public data; results are speculative.
+**[Download the latest version](../../releases/latest)** · [Terms of use](LICENSE.md) · [Credits and sources](CREDITS.md)
 
-## Download and run (Windows)
+![The globe with the satellite arcs](images/globe.jpg)
+
+| The flight | The sea floor and the search |
+|---|---|
+| ![The aircraft at night off Penang](images/flight.jpg) | ![The searched sea floor](images/sea-floor.jpg) |
+
+**The recovered debris, where it belongs on the aircraft**
+
+![Where the recovered parts belong on the aircraft](images/debris.jpg)
+
+## What this is, and what it is not
+
+- It is made for illustration, research and education, from public data only.
+- It is **not** an official investigation, and it does not claim to know where the aircraft is. The simulations are speculative.
+- Parts of the 3D scenes, such as the water entry, clouds, the sea and city lights, are illustrations and not evidence.
+- It is not connected with, or endorsed by, Malaysia Airlines, Boeing, or any government or investigation body. The Malaysia Airlines name and logo are trademarks of their owner and appear only because the real aircraft carried them.
+
+## Download and run
 
 1. Download `ATLAS370-win64.zip` from the [latest release](../../releases/latest).
-2. Unzip it anywhere.
+2. Unzip it into a new folder.
 3. Run `ATLAS370/ATLAS370.exe`.
 
 Windows may show a SmartScreen warning because the program is not signed: choose **More info → Run anyway**.
@@ -18,20 +35,24 @@ Windows may show a SmartScreen warning because the program is not signed: choose
 
 ## Using it
 
-- It opens as a normal window. Resize it or maximise it; **F11** or **Alt+Enter** switch to full screen, and the **Graphics** page has the same choice.
-- On a laptop or an older PC, the **Graphics** page (the gauge icon on the left) sets the picture quality. **Auto** finds what the computer can keep smooth; clouds, sea, city, shadows and a frame limit can also be set one by one.
+- **Globe, Region, Box and Aircraft** at the top switch between the views. Select anything to see its source.
 - **Space** plays and pauses the timeline; the arrow keys step through the events.
-- Everything in the archive can be browsed, and the simulations (flight paths, descent, sinking and seabed, debris drift) run built in: open **Run a simulation**, pick one, press **Start**. Nothing else to install.
-- The drift simulation needs the ocean current data (BRAN2020, 1.2 GB). The first time, the app offers to download it with one click (from this repository's releases, `ATLAS370-ocean-currents-BRAN2020.zip`); it is kept on the computer after that.
-- Results are saved under `%LOCALAPPDATA%\ATLAS370\runs`.
+- **Simulations** (flight paths, descent, sinking and seabed, debris drift) are built in: open the Simulations page, choose **New run**, pick one and press **Start**. The drift simulation offers to download its ocean data the first time.
+- **Graphics** (the gauge icon) sets the picture quality for slower computers. **Auto** finds what yours can keep smooth.
+- **F11** or **Alt+Enter** switches to full screen. Results are saved under `%LOCALAPPDATA%\ATLAS370\runs`.
 
-## Contents of this repository
+## Terms, in short
 
-The program itself is in the [releases](../../releases) (it is too large for the repository).
+ATLAS 370 is free to use. Please do not reverse engineer it or present it as your own. The parts made by others keep their own licences. The full text is in [LICENSE.md](LICENSE.md).
 
-- `CREDITS.md` — the software, photos and sources used, with their licences.
-- `LICENSES/` — the licence texts of the third-party parts (`LICENSES/python/` for the simulation engine's Python packages).
+## Authorities and rights holders
 
-This project is not connected with, or endorsed by, Malaysia Airlines. Its name and logo are trademarks of their owner and appear only because the real aircraft carried them.
+If the Malaysian authorities want this project changed or taken down, I will comply. If they want to use it, or anything in it that is mine to give, they are welcome to, free of charge. Details are in [LICENSE.md](LICENSE.md#malaysian-authorities).
 
-The data are taken from public reports and releases (ATSB, Geoscience Australia, CSIRO, DST Group, the Malaysian investigation, Inmarsat's published log and others). See `CREDITS.md`.
+## Contact
+
+Found a mistake, a missing source, or something that should not be here? [Open an issue](../../issues). Issues are public, so please do not post private details there.
+
+Developed by Alili Mohamed Bahaeddine.
+
+The data come from public reports and releases by the ATSB, Geoscience Australia, CSIRO, DST Group, the Malaysian investigation, Inmarsat's published log and others. Map data © OpenStreetMap contributors. The photo of 9M-MRO in the debris picture is by Laurent ERRERA (CC BY-SA 2.0). The full list is in [CREDITS.md](CREDITS.md).
